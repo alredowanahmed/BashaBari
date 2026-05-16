@@ -62,8 +62,8 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/bashabari.git
-cd bashabari
+git clone https://github.com/alredowanahmed/BashaBari.git
+cd BashaBari
 
 # Install dependencies
 npm install
