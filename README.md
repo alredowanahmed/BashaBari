@@ -1,90 +1,99 @@
-# 🏠 BashaBari — বাংলাদেশের বাড়ি ভাড়ার প্ল্যাটফর্ম
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:172554,100:2563EB&height=180&section=header&text=BashaBari&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Bangladesh%20House%20Rental%20Platform&descAlignY=60&descSize=15" width="100%" alt="BashaBari — Bangladesh house rental platform" />
+  <p><strong>বাসা খুঁজুন সরাসরি। বাড়িওয়ালার সঙ্গে যোগাযোগ করুন। দালাল কমিশন ছাড়া।</strong></p>
+  <p><a href="https://bashabari.pro.bd">Live Platform</a> · <a href="https://github.com/alredowanahmed/BashaBari">Source</a></p>
+  <p><img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript" alt="TypeScript" /> <img src="https://img.shields.io/badge/Supabase-Backend-3ECF8E?style=flat-square&logo=supabase" alt="Supabase" /> <img src="https://img.shields.io/badge/Vite-Build-646CFF?style=flat-square&logo=vite" alt="Vite" /></p>
+</div>
 
-> Bangladesh's modern house rental platform — connecting landlords and tenants across 64 districts.
+## Overview
 
-[![React](https://img.shields.io/badge/React-18.x-61dafb?logo=react)](https://reactjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)](https://typescriptlang.org)
-[![Supabase](https://img.shields.io/badge/Supabase-Database-green?logo=supabase)](https://supabase.com)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38bdf8?logo=tailwindcss)](https://tailwindcss.com)
-[![Vite](https://img.shields.io/badge/Build-Vite-646cff?logo=vite)](https://vitejs.dev)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**BashaBari** is a Bangladesh-focused house-rental platform concept designed to connect tenants and landlords directly. Its product direction emphasizes accessible property discovery, location-aware search, listing details, and direct communication—without a broker-commission model.
 
----
+The platform is intended for Bangladesh's rental market and aims to support property discovery across the country's districts. Availability, verification and listing details depend on the data currently published on the live platform.
 
-## ✨ Features
+## Platform features
 
-### For Landlords (বাড়িওয়ালা)
-- 📸 Upload up to 10 photos of the property
-- 📍 Pin exact location on interactive map
-- 📞 Direct contact system
-- ✏️ Full listing management dashboard
-- 📊 View count analytics per listing
+### For landlords
 
-### For Tenants (ভাড়াটিয়া)
-- 🗺️ Map-based search — see available properties visually
-- 🔍 Advanced filters: area, price, bedrooms, bachelor/family
-- ❤️ Save favorite listings
-- 💬 Direct contact with landlords
-- 📱 Mobile-first, works perfectly on phone
+- Create and manage property listings.
+- Add property photos and location details.
+- Manage listing availability through a dashboard.
+- Review listing activity where analytics are enabled.
+- Receive direct enquiries from prospective tenants.
 
-### Platform
-- 🔐 Secure auth (Email + Google OAuth via Supabase)
-- 🌐 SEO optimized — Bengali + English keywords
-- ⚡ Super fast — React 18 + Vite
-- 📦 64 districts of Bangladesh covered
+### For tenants
 
----
+- Browse rental properties with map-based discovery.
+- Filter listings by location, rent, bedrooms and rental preference.
+- Save favourite properties.
+- View property information and contact landlords directly.
+- Use a mobile-friendly interface.
 
-## 🛠️ Tech Stack
+### Platform capabilities
+
+- Supabase authentication, database and storage.
+- Bengali and English-oriented search content.
+- AI-assisted listing description support through Google Gemini.
+- Leaflet-based location discovery.
+- SEO assets such as robots instructions and sitemap.
+
+## Technology
 
 | Layer | Technology |
-|-------|-----------|
-| Framework | React 18.x (Vite) |
-| Language | TypeScript 5.x |
-| Styling | Tailwind CSS v4 |
-| Database | Supabase (Postgres) |
-| Auth | Supabase Auth |
+|---|---|
+| Frontend | React 18, TypeScript 5 |
+| Build | Vite |
+| Styling | Tailwind CSS 4 |
+| Database and auth | Supabase |
 | Storage | Supabase Storage |
 | Maps | Leaflet |
-| AI | Google Gemini API (AI Description Generator) |
-| SEO | React Helmet Async + Sitemap.xml |
+| AI-assisted writing | Google Gemini API |
+| SEO | React Helmet Async and sitemap assets |
 
----
+## Local development
 
-## 🚀 Getting Started
+**Requirements:** Node.js 18+ and npm.
 
-### Prerequisites
-- Node.js 18+
-- Supabase account & Project URL/Anon Key
-- Google Gemini API Key (for AI features)
-
-
-
-
----
-
-## 📁 Project Structure
-
+```bash
+git clone https://github.com/alredowanahmed/BashaBari.git
+cd BashaBari
+npm install
 ```
+
+Configure Supabase and Gemini credentials using local environment variables before starting features that depend on those services. Never commit private keys.
+
+Start the application using the development command configured in `package.json`:
+
+```bash
+npm run dev
+```
+
+## Project structure
+
+```text
 src/
-├── components/          # Reusable UI components
-├── pages/               # Page components (Home, Listings, Dashboard, etc.)
-├── services/            # API & DB services (Supabase, Gemini)
-├── utils/               # Helper functions
-└── types/               # TypeScript interfaces
+├── components/    # Reusable interface components
+├── pages/         # Home, listings, dashboard and other routes
+├── services/      # Supabase and Gemini service integrations
+├── utils/         # Shared helpers
+└── types/         # TypeScript interfaces
 public/
-├── robots.txt           # SEO bot instructions
-└── sitemap.xml          # Search engine sitemap
+├── robots.txt     # Crawler instructions
+└── sitemap.xml    # Search engine sitemap
 ```
 
----
+## Trust and safety
 
-## 🌍 Live Demo
+- Confirm landlord identity and property ownership before describing a listing as verified.
+- Never send deposits or advance rent without independently checking the property and owner.
+- Protect phone numbers, identity documents and private messages.
+- Keep authentication and database permissions enforced by Supabase policies—not only by frontend UI.
+- Rental availability and prices can change; confirm details directly before making decisions.
 
-🔗 [bashabari.pro.bd](https://bashabari.pro.bd)
+## Live platform
 
----
+[bashabari.pro.bd](https://bashabari.pro.bd)
 
-## 📄 License
+## Author
 
-MIT © 2026 BashaBari
+Created by **Protex** · [GitHub profile](https://github.com/alredowanahmed)
